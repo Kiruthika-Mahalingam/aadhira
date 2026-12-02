@@ -1,0 +1,53 @@
+RENTAL AND TENANCY LAW - BASIC PRINCIPLES (SAMPLE REFERENCE DOCUMENT)
+
+1. Security Deposit
+Most Indian states regulate the maximum security deposit a landlord can
+collect (commonly capped at a multiple of monthly rent under the relevant
+state's Rent Control Act or the Model Tenancy Act, 2021, where adopted). A
+landlord is expected to refund the security deposit, minus any lawful
+deductions for damages beyond normal wear and tear or unpaid dues, within a
+reasonable period after the tenant vacates - the Model Tenancy Act suggests
+this should happen within one month of the tenant handing over possession.
+
+2. Withholding of Deposit
+If a landlord withholds a security deposit without a valid, itemized reason,
+the tenant has a civil remedy: a written demand notice followed, if
+unresolved, by a complaint before the Rent Authority (where constituted under
+the Model Tenancy Act) or a civil suit for recovery of the deposit with
+interest. Some states also allow tenants to approach consumer forums if the
+tenancy involves clear consideration for a service, though this is
+jurisdiction-dependent and contested in Indian consumer law.
+
+3. Notice Period for Eviction
+A landlord generally cannot evict a tenant without following the due process
+specified in the lease agreement and the applicable state rent law - typically
+requiring written notice of a specified period (commonly 15-30 days for
+month-to-month tenancies, or as agreed in a fixed-term lease) and, in case of
+dispute, an order from the Rent Authority or competent court. Self-help
+eviction (e.g. changing locks, cutting utilities) without legal process is
+generally unlawful.
+
+4. Maintenance Responsibilities
+Unless the rental agreement specifies otherwise, structural repairs are
+typically the landlord's responsibility while minor day-to-day maintenance is
+the tenant's responsibility. A lease that is silent on maintenance
+responsibility is considered incomplete and a common source of later
+disputes.
+
+5. Lock-in Period
+A "lock-in period" clause prevents either party from terminating the lease
+before a specified time without penalty. Such clauses are enforceable if
+reasonable and mutually agreed, but a lock-in that applies only to the tenant
+and not the landlord may be viewed as one-sided.
+
+RECOMMENDED NEXT STEPS FOR TENANTS WITH DEPOSIT DISPUTES:
+- Send a written notice to the landlord demanding refund with a reasonable
+  deadline, keeping proof of delivery.
+- Check the specific security deposit and refund rules of your state's rent
+  law or the Model Tenancy Act if adopted in your state.
+- Approach the Rent Authority (if constituted in your state) for a formal
+  complaint.
+- If no Rent Authority exists, consider a civil suit for recovery of money in
+  the appropriate small causes / civil court.
+- Consult a local property law advocate for advice specific to your state's
+  rent control legislation.

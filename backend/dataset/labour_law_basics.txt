@@ -1,0 +1,57 @@
+LABOUR AND EMPLOYMENT LAW - BASIC PRINCIPLES (SAMPLE REFERENCE DOCUMENT)
+
+1. Termination of Employment
+Under Indian labour law, "workmen" as defined by the Industrial Disputes Act, 1947
+are generally entitled to notice or pay in lieu of notice before termination,
+except in cases of proven misconduct established through a fair domestic enquiry.
+For employees not classified as "workmen" (e.g. many managerial and supervisory
+roles), termination terms are primarily governed by the employment contract
+itself, subject to the notice period agreed in that contract and any applicable
+Shops and Establishments Act of the relevant state.
+
+2. Notice Period
+A reasonable notice period (commonly 30 to 90 days, depending on the contract
+and applicable state Shops and Establishments Act) is standard practice.
+An employment contract that provides for termination "without notice and
+without cause" for the employer, while requiring a long notice period from the
+employee, is considered a one-sided clause and may be challenged as unfair,
+particularly for workmen covered under the Industrial Disputes Act.
+
+3. Retrenchment Compensation
+Where termination amounts to "retrenchment" under the Industrial Disputes Act,
+1947, an eligible workman who has completed at least one year of continuous
+service is generally entitled to retrenchment compensation equal to 15 days'
+average pay for every completed year of continuous service, in addition to
+notice pay.
+
+4. Non-Compete and Non-Solicitation Clauses
+Under Section 27 of the Indian Contract Act, 1872, agreements that restrain a
+person from carrying on a lawful profession, trade, or business are void,
+except for the limited statutory exception relating to the sale of goodwill of
+a business. Courts have generally held that post-employment non-compete
+clauses restricting a former employee's right to work elsewhere are
+unenforceable in India, though reasonable confidentiality and non-solicitation
+of clients/employees during and for a limited period after employment may be
+upheld if narrowly drafted.
+
+5. Salary and Wage Protection
+The Payment of Wages Act, 1936 and the Code on Wages, 2019 require timely
+payment of wages and restrict unauthorized deductions. An employment contract
+that does not clearly specify salary structure, payment date, or authorized
+deductions is considered incomplete and risky for the employee.
+
+6. Statutory Leave
+Employees are typically entitled to certain minimum leave (earned/privilege
+leave, sick leave, casual leave) under the applicable state Shops and
+Establishments Act or Factories Act, 1948. A contract silent on leave
+entitlements does not remove this statutory right, but its absence from the
+contract makes the actual entitlement harder for an employee to verify.
+
+RECOMMENDED NEXT STEPS FOR EMPLOYEES FACING SUDDEN TERMINATION:
+- Request the termination letter in writing, stating the reason.
+- Check whether the notice period specified in the contract was honoured.
+- Check eligibility for retrenchment compensation if applicable.
+- Approach the local Labour Commissioner's office for conciliation if the
+  employer is non-compliant.
+- Consult a labour law advocate for a case-specific opinion before signing
+  any full-and-final settlement or release document.

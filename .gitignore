@@ -1,0 +1,36 @@
+# Backend
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/vectorstore/faiss.index
+backend/vectorstore/metadata.pkl
+*.pyc
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated files
+frontend/tsconfig.tsbuildinfo
+
+
+# Environment secrets
+.env
+**/.env
+
+# Python virtual environment
+venv/
+**/venv/
+
+# Local database
+backend/safemap.db
+# Large geographic dataset
+backend/dataset/geojson/INDIA_DISTRICTS.geojson
+
+# Local database
+backend/safemap.db

@@ -1,0 +1,37 @@
+CYBER LAW - BASIC PRINCIPLES (SAMPLE REFERENCE DOCUMENT)
+
+1. Governing Statute
+The Information Technology Act, 2000 (as amended) is the primary law
+governing electronic contracts, digital signatures, cybercrime, and data
+protection obligations for intermediaries in India, supplemented by the
+Digital Personal Data Protection Act, 2023 for personal data handling.
+
+2. Data Breach and Personal Data
+Under the Digital Personal Data Protection Act, 2023, entities that process
+personal data ("Data Fiduciaries") must implement reasonable security
+safeguards and notify affected individuals and the Data Protection Board of
+India in the event of a personal data breach.
+
+3. Cybercrime Complaints
+Victims of cybercrime (hacking, identity theft, online fraud, cyberstalking,
+etc.) can file complaints via the National Cyber Crime Reporting Portal
+(cybercrime.gov.in) or at the nearest police station's cyber cell.
+
+4. Electronic Contracts
+Electronic contracts (click-wrap, browse-wrap agreements) are generally
+enforceable under the Indian Contract Act, 1872 read with the Information
+Technology Act, 2000, provided the essentials of a valid contract are met and
+the terms were reasonably brought to the other party's notice.
+
+5. Intermediary Liability
+Online platforms ("intermediaries") that merely host third-party content can
+claim safe-harbour protection under Section 79 of the IT Act, 2000, provided
+they comply with due diligence requirements and take down unlawful content
+upon receiving actual knowledge or a government/court order.
+
+RECOMMENDED NEXT STEPS FOR CYBERCRIME VICTIMS:
+- Preserve evidence (screenshots, transaction IDs, headers) before it is lost.
+- File a complaint on cybercrime.gov.in or at a cyber cell / police station.
+- For financial fraud, contact your bank immediately to attempt a transaction
+  reversal under RBI's limited-liability guidelines for reported fraud.
+- Consult a cyber law advocate for complex data breach or IP-related matters.

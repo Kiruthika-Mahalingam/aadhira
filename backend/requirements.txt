@@ -1,0 +1,26 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+python-dotenv==1.0.1
+pydantic==2.9.2
+pydantic-settings==2.5.2
+
+# Google Gemini SDK (unified Google Gen AI SDK - the older
+# `google-generativeai` package is deprecated, do not use it)
+google-genai==1.21.1
+
+# RAG / embeddings / vector store
+sentence-transformers==3.1.1
+faiss-cpu==1.8.0.post1
+numpy==1.26.4
+
+# PDF processing
+PyMuPDF==1.24.11
+reportlab==4.2.5
+
+# OCR (used by ocr.py; optional for Phase 8, kept for forward-compat)
+pytesseract==0.3.13
+Pillow==10.4.0
+
+# Utilities
+python-multipart==0.0.12
+loguru==0.7.2

@@ -1,0 +1,50 @@
+CONTRACT LAW - BASIC PRINCIPLES (SAMPLE REFERENCE DOCUMENT)
+
+1. Essentials of a Valid Contract
+Under the Indian Contract Act, 1872, a valid contract requires: a lawful
+offer and acceptance, lawful consideration, free consent of parties competent
+to contract, and a lawful object. An agreement missing any of these essentials
+may be void or voidable.
+
+2. Non-Compete Clauses (Section 27)
+Section 27 of the Indian Contract Act, 1872 declares agreements in restraint
+of trade void, with a narrow exception for restraints agreed as part of the
+sale of the goodwill of a business. This is why broad post-employment
+non-compete clauses are generally unenforceable in India, even if included in
+a signed employment contract.
+
+3. Penalty Clauses
+Section 74 of the Indian Contract Act, 1872 allows a party to recover
+"reasonable compensation" for breach where a contract specifies a penalty,
+but Indian courts do not automatically enforce the full stated penalty amount
+- only what is proven to be a genuine pre-estimate of loss or otherwise
+reasonable, even if the contract names a specific figure.
+
+4. One-Sided (Unconscionable) Contracts
+While Indian contract law does not have a single codified "unconscionable
+contract" doctrine as broad as some other jurisdictions, courts have struck
+down or refused to enforce terms that are found to be opposed to public
+policy, unfairly one-sided, or the product of unequal bargaining power,
+particularly in standard-form contracts where one party had little
+opportunity to negotiate.
+
+5. Confidentiality (NDA) Clauses
+Confidentiality clauses/NDAs are generally enforceable in India as they do
+not restrain lawful trade in the way a non-compete does; they instead protect
+a legitimate interest (confidential information). However, an NDA that is
+overly broad in scope, indefinite in duration, or that seeks to restrict
+disclosure of information that is already public may be challenged as
+unreasonable.
+
+6. Missing or Ambiguous Clauses
+Contracts silent on key terms (payment amount, timelines, termination
+conditions, dispute resolution/jurisdiction) create ambiguity that is
+generally resolved against the party that drafted the contract (contra
+proferentem), but this is decided case by case and adds litigation risk for
+both sides.
+
+RECOMMENDED NEXT STEPS BEFORE SIGNING A CONTRACT:
+- Ensure all commercial terms (amount, dates, deliverables) are explicit.
+- Check termination and notice clauses are mutual, not one-sided.
+- Avoid signing broad non-compete clauses; negotiate them out or narrow them.
+- Have a lawyer review any contract above a significant value or duration.
